@@ -9,7 +9,7 @@ export default function App() {
   const [clicks, setClicks] = useState(0);
 
   const query = useQuery({
-    queryKey: [],
+    queryKey: ['notes'],
     queryFn: () => {},
   });
 
