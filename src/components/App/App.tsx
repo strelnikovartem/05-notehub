@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { useQuery } from '@tanstack/react-query';
+import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import NoteList from '../NoteList/NoteList';
 import css from './App.module.css';
 import axios from 'axios';
@@ -11,6 +11,7 @@ export default function App() {
   const query = useQuery({
     queryKey: ['notes'],
     queryFn: () => {},
+    placeholderData: keepPreviousData,
   });
 
   useEffect(() => {
